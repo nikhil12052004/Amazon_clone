@@ -1,0 +1,92 @@
+<div class="hero-msg">
+            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a>Click here to go to amazon.in</a></p>
+
+
+
+
+
+
+
+            .sidebar {
+    background-color: white;
+    width: 380px;
+    height: 100vh;  /* Full height */
+    position: fixed; /* Makes it stay on top */
+    top: 0;
+    left: 0;
+    transition: all 0.5s;
+    transform: translateX(-390px);
+    overflow-y: auto;
+    box-shadow: 2px 2px 30px black;
+    z-index: 1000;  /* Ensures it stays above other elements */
+}
+
+.hdn-head {
+    background-color: #232f3e;
+    height: 60px;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+.hdn-head h2 {
+    line-height: 60px;
+}
+.hdn-head h3{
+    padding: 20px 25px;
+    color: rgb(39,39,39);
+}
+
+.hdn-content ul div {
+    display: flex;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 14px;
+    color: rgb(70,70,70);
+    padding: 15px 25px;
+    justify-content: space-between;
+}
+.hdn-content {
+    padding: 10px 25px;  /* Add padding to push h3 away from left */
+}
+
+.hdn-content h3 {
+    margin-bottom: 10px;  /* Add some spacing below h3 */
+    color: rgb(39,39,39);
+}
+ .fa-xmark{
+    top: 20px;
+    left: 400px;
+    position: absolute;
+    font-size: 30px;
+    z-index: 101;
+    display: none;
+ }
+ .fa-angle-right{
+    color: rgb(27,27,27);
+ }
+ .hdn-content ul div:hover{
+    background-color: rgb(230,227,227);
+ }
+ .hdn-content ul{
+    padding-bottom: 9px;
+ }
+
+ .black{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+ }
+
+
+ .black.active{
+    width: 100%;
+    z-index: 100;
+ }
+ .sidebar.active{
+    transform: translateX(0);
+ }
+ .fa-xmark.active{
+    display: block;
+ } 
